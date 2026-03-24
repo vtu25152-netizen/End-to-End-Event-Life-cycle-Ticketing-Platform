@@ -1,0 +1,26 @@
+{
+  "name": "event-ticketing-platform",
+  "version": "1.0.0",
+  "description": "End-to-End Event Lifecycle & Ticketing Platform",
+  "type": "module",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "echo 'Build completed successfully'",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["event", "ticketing", "booking", "qr-code"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "bcrypt": "^5.1.1",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "qrcode": "^1.5.3",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  }
+}

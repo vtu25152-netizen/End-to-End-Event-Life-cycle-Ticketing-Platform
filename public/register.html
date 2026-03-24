@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Event Ticketing Platform</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <h1>Event Ticketing Platform</h1>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/events">Events</a>
+        <a href="/login">Login</a>
+        <a href="/register">Register</a>
+      </nav>
+    </div>
+  </nav>
+
+  <div class="auth-container">
+    <div class="auth-card">
+      <h2>Create Your Account</h2>
+
+      <div id="alertContainer"></div>
+
+      <form id="registerForm">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" required placeholder="Enter your full name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" required placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" required placeholder="Enter your password" minlength="6">
+        </div>
+
+        <div class="form-group">
+          <label for="role">Account Type</label>
+          <select id="role" name="role" required>
+            <option value="">Select account type</option>
+            <option value="attendee">Attendee</option>
+            <option value="organizer">Event Organizer</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Register</button>
+      </form>
+
+      <p style="text-align: center; margin-top: 1.5rem; color: var(--text-light);">
+        Already have an account? <a href="/login" style="color: var(--primary-color);">Login here</a>
+      </p>
+    </div>
+  </div>
+
+  <script src="/js/auth.js"></script>
+</body>
+</html>

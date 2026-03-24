@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Browse Events - Event Ticketing Platform</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <h1>Event Ticketing Platform</h1>
+      <nav id="navLinks"></nav>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="page-header">
+      <h2>Browse Events</h2>
+      <p>Discover and book tickets for upcoming events</p>
+    </div>
+
+    <div id="alertContainer"></div>
+
+    <div id="loadingContainer" class="loading">
+      <p>Loading events...</p>
+    </div>
+
+    <div id="eventsContainer" class="grid"></div>
+  </div>
+
+  <div id="eventDetailModal" class="modal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeEventDetail()">&times;</button>
+      <div id="eventDetailContent"></div>
+    </div>
+  </div>
+
+  <script src="/js/common.js"></script>
+  <script src="/js/events.js"></script>
+</body>
+</html>
